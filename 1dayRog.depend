@@ -1,0 +1,1613 @@
+# depslib dependency file v1.0
+1584752130 source:c:\c++\programs\1dayrog\model\clevel\clevel.cpp
+	"CLevel.h"
+
+1584752701 c:\c++\programs\1dayrog\model\clevel\clevel.h
+	<stdio.h>
+	<iostream>
+	<vector>
+	<string>
+	<sstream>
+	"../CGlobalModel.h"
+	"../CBaseModelObject.h"
+	"CMap/CMap.h"
+	"../CPlayer/CPlayer.h"
+	"../Creatures/CEnemy/CEnemy.h"
+	"../Creatures/CEnemy/CEnemy_list.h"
+	"../CWorld/GWorld.h"
+	"../CWorld/CWorld.h"
+	"../CWorld/CPerson.h"
+	"../CRuler/CRuler.h"
+	"../Creatures/CPawn.h"
+
+1584830555 c:\c++\programs\1dayrog\model\cglobalmodel.h
+	<stdio.h>
+	<iostream>
+	<vector>
+	<string>
+	<sstream>
+	"../pcgGlobal.h"
+	"CBaseModelObject.h"
+
+1579595126 c:\c++\programs\1dayrog\model\cbasemodelobject.h
+	<stdio.h>
+	<iostream>
+	<vector>
+	<string>
+	<sstream>
+	"../pcgGlobal.h"
+
+1579860766 c:\c++\programs\1dayrog\model\clevel\cmap\cmap.h
+	<stdio.h>
+	<iostream>
+	<vector>
+	<string>
+	<sstream>
+	"../../CGlobalModel.h"
+	"../../CBaseModelObject.h"
+	"CTile.h"
+	"../../CWorld/CLocation.h"
+
+1579595780 c:\c++\programs\1dayrog\model\clevel\cmap\ctile.h
+	<stdio.h>
+	<iostream>
+	<vector>
+	<string>
+	<sstream>
+	"../../CGlobalModel.h"
+	"../../CBaseModelObject.h"
+
+1579860890 source:c:\c++\programs\1dayrog\model\clevel\cmap\cmap.cpp
+	"CMap.h"
+
+1578781846 source:c:\c++\programs\1dayrog\model\clevel\cmap\ctile.cpp
+	"CTile.h"
+
+1584752898 source:c:\c++\programs\1dayrog\main.cpp
+	<cstdlib>
+	<iostream>
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"presenter/CPresenter.h"
+	"model/CWorld/GWorld.h"
+	"Sup/SoundPlayer/CSoundPlayer.h"
+	"model/CDialogue/CDialogueList.h"
+	"model/CDialogue/console_dialogue_presenter.h"
+	"view/CView.h"
+
+1583277054 c:\c++\programs\1dayrog\pcgglobal.h
+	<iostream>
+	<stdio.h>
+	<string>
+	<map>
+	<vector>
+	<sstream>
+	<string>
+	"SDL.h"
+	"Windows.h"
+
+1578298428 source:c:\c++\programs\1dayrog\sup\eternalsdl\ceternalsdl.cpp
+
+1578330254 source:c:\c++\programs\1dayrog\sup\loadwindow\cloadwindow.cpp
+	"CLoadWindow.h"
+
+1578329618 c:\c++\programs\1dayrog\sup\loadwindow\cloadwindow.h
+	<iostream>
+	<stdio.h>
+	<string>
+	<string>
+	<sstream>
+	"SDL.h"
+	"SDL_ttf.h"
+	"../../pcgGlobal.h"
+	"../SDL_stuf/CRenderGate.h"
+	"../SDL_stuf/baseSDL.h"
+
+1578298648 c:\c++\programs\1dayrog\sup\sdl_stuf\crendergate.h
+	<iostream>
+	<stdio.h>
+	<string>
+	<cmath>
+	<string>
+	<sstream>
+	<vector>
+	"SDL.h"
+	"SDL_ttf.h"
+
+1578482832 c:\c++\programs\1dayrog\sup\sdl_stuf\basesdl.h
+	<iostream>
+	<stdio.h>
+	<string>
+	<string>
+	<sstream>
+	"SDL.h"
+	"SDL_ttf.h"
+	"cGraf.h"
+	"Surface_hand.h"
+	"../../pcgGlobal.h"
+	"GSDL.h"
+
+1578298430 c:\c++\programs\1dayrog\sup\sdl_stuf\cgraf.h
+	<iostream>
+	<ctime>
+	<vector>
+	<stdio.h>
+	"SDL.h"
+	"customSDL.h"
+	<iostream>
+	<ctime>
+	<vector>
+	"SDL.h"
+	"../../pcgGlobal.h"
+
+1578298430 c:\c++\programs\1dayrog\sup\sdl_stuf\customsdl.h
+	<iostream>
+	<stdio.h>
+	<string>
+	<cmath>
+	<string>
+	<sstream>
+	"SDL.h"
+	"SDL_ttf.h"
+	"cGraf.h"
+	"Surface_hand.h"
+	"../../pcgGlobal.h"
+	"GSDL.h"
+
+1578298430 c:\c++\programs\1dayrog\sup\sdl_stuf\surface_hand.h
+	<iostream>
+	<stdio.h>
+	<string>
+	<cmath>
+	<string>
+	<sstream>
+	"SDL.h"
+	"SDL_ttf.h"
+	"../../pcgGlobal.h"
+
+1578298430 c:\c++\programs\1dayrog\sup\sdl_stuf\gsdl.h
+
+1582149411 source:c:\c++\programs\1dayrog\sup\logs\clog.cpp
+	"cLog.h"
+
+1582149221 c:\c++\programs\1dayrog\sup\logs\clog.h
+	<iostream>
+	<ostream>
+	<stdio.h>
+	<string>
+	<map>
+	<vector>
+	<fstream>
+
+1578298428 source:c:\c++\programs\1dayrog\sup\logs\screensaver\cscreensaver.cpp
+	"CScreenSaver.h"
+
+1578298428 c:\c++\programs\1dayrog\sup\logs\screensaver\cscreensaver.h
+	<iostream>
+	<ostream>
+	<stdio.h>
+	<string>
+	<map>
+	<vector>
+	<fstream>
+	<sstream>
+	"../cLog.h"
+	"../../../pcgGlobal.h"
+
+1578298428 source:c:\c++\programs\1dayrog\sup\menu_sys\button.cpp
+	"Button.h"
+
+1578298428 c:\c++\programs\1dayrog\sup\menu_sys\button.h
+	<iostream>
+	<vector>
+	<stdio.h>
+	<string>
+	"../QABsys/trueQAB.h"
+
+1578298428 c:\c++\programs\1dayrog\sup\qabsys\trueqab.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	"../../pcgGlobal.h"
+	"SDL.h"
+	"SDL_ttf.h"
+	"../Logs/ScreenSaver/CScreenSaver.h"
+
+1578298428 source:c:\c++\programs\1dayrog\sup\menu_sys\menu.cpp
+	"Menu.h"
+
+1578298428 c:\c++\programs\1dayrog\sup\menu_sys\menu.h
+	<iostream>
+	<vector>
+	<stdio.h>
+	<string>
+	<sstream>
+	"../QABsys/trueQAB.h"
+	"Button.h"
+
+1583014362 source:c:\c++\programs\1dayrog\sup\menu_sys\menu_hand.cpp
+	"Menu_hand.h"
+
+1578298428 c:\c++\programs\1dayrog\sup\menu_sys\menu_hand.h
+	<iostream>
+	<vector>
+	<stdio.h>
+	<string>
+	"../QABsys/trueQAB.h"
+	"Menu.h"
+
+1578298428 source:c:\c++\programs\1dayrog\sup\qabsys\trueqab.cpp
+	"trueQAB.h"
+
+1582287164 source:c:\c++\programs\1dayrog\sup\rndptk\rndptk.cpp
+	"rndptk.h"
+
+1578298430 c:\c++\programs\1dayrog\sup\rndptk\rndptk.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+
+1578569770 source:c:\c++\programs\1dayrog\sup\russianfont\crussianfont.cpp
+	"CRussianFont.h"
+
+1578569800 c:\c++\programs\1dayrog\sup\russianfont\crussianfont.h
+	<iostream>
+	<stdio.h>
+	<string>
+	<string>
+	<sstream>
+	"SDL.h"
+	"SDL_ttf.h"
+	"../../pcgGlobal.h"
+
+1578298430 source:c:\c++\programs\1dayrog\sup\sdl_stuf\anima.cpp
+
+1578570286 source:c:\c++\programs\1dayrog\sup\sdl_stuf\basesdl.cpp
+	"baseSDL.h"
+
+1578298430 source:c:\c++\programs\1dayrog\sup\sdl_stuf\crendergate.cpp
+	"CRenderGate.h"
+
+1584828846 c:\c++\programs\1dayrog\model\cmodel.h
+	<stdio.h>
+	<iostream>
+	<vector>
+	<string>
+	<sstream>
+	"CGlobalModel.h"
+	"CBaseModelObject.h"
+	"CLevel/CLevel.h"
+	"CRuler/CRuler.h"
+	"CPlayer/CPlayer.h"
+
+1584709733 c:\c++\programs\1dayrog\model\cruler\cruler.h
+	<stdio.h>
+	<iostream>
+	<vector>
+	<string>
+	<sstream>
+	"../CPlayer/CPlayer.h"
+	"CTurnQueue.h"
+
+1584752146 c:\c++\programs\1dayrog\model\cplayer\cplayer.h
+	<stdio.h>
+	<iostream>
+	<vector>
+	<string>
+	<sstream>
+	"../../Sup/QABsys/trueQAB.h"
+	"../CBaseModelObject.h"
+	"../Creatures/CBaseCreature.h"
+
+1583344958 c:\c++\programs\1dayrog\model\creatures\cbasecreature.h
+	<stdio.h>
+	<iostream>
+	<vector>
+	<string>
+	<sstream>
+	"../../pcgGlobal.h"
+	"../CGlobalModel.h"
+
+1578299738 source:c:\c++\programs\1dayrog\sup\sdl_stuf\customsdl.cpp
+	"customSDL.h"
+
+1578299832 source:c:\c++\programs\1dayrog\sup\sdl_stuf\cview.cpp
+	"cGraf.h"
+
+1578298430 source:c:\c++\programs\1dayrog\sup\sdl_stuf\graf_pp.cpp
+	"Graf_PP.h"
+
+1578298430 c:\c++\programs\1dayrog\sup\sdl_stuf\graf_pp.h
+	<iostream>
+	<stdio.h>
+	<vector>
+	<thread>
+	<sstream>
+	<string>
+	"SDL.h"
+	"cGraf.h"
+	"customSDL.h"
+	"../Logs/cLog.h"
+
+1578650956 source:c:\c++\programs\1dayrog\sup\sdl_stuf\otf_render.cpp
+	"OTF_render.h"
+
+1578655978 c:\c++\programs\1dayrog\sup\sdl_stuf\otf_render.h
+	<iostream>
+	<stdio.h>
+	<string>
+	<string>
+	<sstream>
+	"SDL.h"
+	"SDL_ttf.h"
+	"cGraf.h"
+	"baseSDL.h"
+	"Surface_hand.h"
+	"../../pcgGlobal.h"
+	"GSDL.h"
+	"../QABsys/trueQAB.h"
+	"../RussianFont/CRussianFont.h"
+
+1578298430 source:c:\c++\programs\1dayrog\sup\sdl_stuf\ttf_render.cpp
+	"TTF_render.h"
+
+1578298430 c:\c++\programs\1dayrog\sup\sdl_stuf\ttf_render.h
+	<iostream>
+	<stdio.h>
+	<string>
+	<cmath>
+	<string>
+	<sstream>
+	"SDL.h"
+	"SDL_ttf.h"
+	"cGraf.h"
+	"../../pcgGlobal.h"
+	"../../Sup/QABsys/trueQAB.h"
+
+1578298430 source:c:\c++\programs\1dayrog\sup\sdl_stuf\viewport.cpp
+	"Viewport.h"
+
+1578298430 c:\c++\programs\1dayrog\sup\sdl_stuf\viewport.h
+	<iostream>
+	<ctime>
+	<vector>
+	"SDL.h"
+	"../../pcgGlobal.h"
+
+1578298430 source:c:\c++\programs\1dayrog\sup\table\cstolb.cpp
+	"CStolb.h"
+
+1578298430 c:\c++\programs\1dayrog\sup\table\cstolb.h
+	<iostream>
+	<stdio.h>
+	<string>
+	<cmath>
+	<string>
+	<sstream>
+	"SDL.h"
+	"SDL_ttf.h"
+	"../SDL_stuf/cGraf.h"
+	"../SDL_stuf/Surface_hand.h"
+	"../../pcgGlobal.h"
+	"../QABsys/trueQAB.h"
+
+1578298430 source:c:\c++\programs\1dayrog\sup\table\ctable.cpp
+	"CTable.h"
+
+1578298430 c:\c++\programs\1dayrog\sup\table\ctable.h
+	<iostream>
+	<stdio.h>
+	<string>
+	<cmath>
+	<string>
+	<sstream>
+	"SDL.h"
+	"SDL_ttf.h"
+	"../SDL_stuf/cGraf.h"
+	"../SDL_stuf/Surface_hand.h"
+	"../../pcgGlobal.h"
+	"../QABsys/trueQAB.h"
+	"CStolb.h"
+
+1578298430 source:c:\c++\programs\1dayrog\sup\table\ctabledrawer.cpp
+	"CTableDrawer.h"
+
+1578298430 c:\c++\programs\1dayrog\sup\table\ctabledrawer.h
+	<iostream>
+	<stdio.h>
+	<string>
+	<cmath>
+	<string>
+	<sstream>
+	"SDL.h"
+	"SDL_ttf.h"
+	"../SDL_stuf/customSDL.h"
+	"../SDL_stuf/cGraf.h"
+	"../SDL_stuf/Surface_hand.h"
+	"../SDL_stuf/Viewport.h"
+	"CTable.h"
+
+1579595804 c:\c++\programs\1dayrog\model\creatures\cenemy\cenemy.h
+	<stdio.h>
+	<iostream>
+	<vector>
+	<string>
+	<sstream>
+	"../../../pcgGlobal.h"
+	"../../CBaseModelObject.h"
+	"../CBaseCreature.h"
+
+1584752189 source:c:\c++\programs\1dayrog\model\cruler\cruler.cpp
+	"CRuler.h"
+	"../CLevel/CLevel.h"
+
+1579004504 source:c:\c++\programs\1dayrog\model\creatures\cenemy\cenemy.cpp
+	"CEnemy.h"
+
+1584709285 source:c:\c++\programs\1dayrog\model\creatures\cenemy\cenemy_list.cpp
+	"CEnemy_list.h"
+
+1584709851 c:\c++\programs\1dayrog\model\creatures\cenemy\cenemy_list.h
+	<stdio.h>
+	<iostream>
+	<vector>
+	<string>
+	<sstream>
+	"../../CGlobalModel.h"
+	"../../CBaseModelObject.h"
+	"CEnemy.h"
+
+1583422866 c:\c++\programs\1dayrog\model\cworld\gworld.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"../../pcgGlobal.h"
+
+1579595746 source:c:\c++\programs\1dayrog\model\citem\cinventory.cpp
+	"CInventory.h"
+
+1579595746 c:\c++\programs\1dayrog\model\citem\cinventory.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"../CBaseModelObject.h"
+	"CBaseItem.h"
+
+1579595004 c:\c++\programs\1dayrog\model\citem\cbaseitem.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"../CGlobalModel.h"
+
+1584226400 c:\c++\programs\1dayrog\model\cworld\clocation.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"CPerson.h"
+	"../CLevel/CMap/CTile.h"
+	"GWorld.h"
+
+1583422834 c:\c++\programs\1dayrog\model\cworld\cperson.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"GWorld.h"
+	"CBackgrounds.h"
+
+1583257240 c:\c++\programs\1dayrog\model\cworld\cbackgrounds.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"GWorld.h"
+
+1584753454 c:\c++\programs\1dayrog\model\cworld\cworld.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"CLocation.h"
+	"CPerson.h"
+	"CClan.h"
+	"CClanList.h"
+	"CPersonList.h"
+	"GWorld.h"
+	"CEventList.h"
+	"CEventRandomiser/CEventRandomiser.h"
+	"CEventChain.h"
+	"../../Sup/rndptk/CTrueRandom.h"
+
+1582282016 c:\c++\programs\1dayrog\model\cworld\cclan.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"GWorld.h"
+	"CPerson.h"
+
+1579857332 c:\c++\programs\1dayrog\model\cworld\cclanlist.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"../../Sup/rndptk/rndforclan.h"
+	"CClan.h"
+
+1579596162 c:\c++\programs\1dayrog\sup\rndptk\rndforclan.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"rndptk.h"
+
+1583257945 c:\c++\programs\1dayrog\model\cworld\cpersonlist.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"../../Sup/rndptk/rndname.h"
+	"../../Sup/rndptk/rndsname.h"
+	"../../Sup/rndptk/rndptk.h"
+	"CPerson.h"
+	"CBackgroundsList.h"
+
+1582194933 c:\c++\programs\1dayrog\sup\rndptk\rndname.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+
+1582195188 c:\c++\programs\1dayrog\sup\rndptk\rndsname.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+
+1582366468 source:c:\c++\programs\1dayrog\model\cworld\cbackgrounds.cpp
+	"CBackgrounds.h"
+
+1582366468 source:c:\c++\programs\1dayrog\model\cworld\cbackgroundslist.cpp
+	"CBackgroundsList.h"
+
+1582366522 c:\c++\programs\1dayrog\model\cworld\cbackgroundslist.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"CBackgrounds.h"
+
+1582298396 source:c:\c++\programs\1dayrog\model\cworld\cclan.cpp
+	"CClan.h"
+
+1579857332 source:c:\c++\programs\1dayrog\model\cworld\cclanlist.cpp
+	"CClanList.h"
+
+1584226400 source:c:\c++\programs\1dayrog\model\cworld\clocation.cpp
+	"CLocation.h"
+	"../../Sup/Logs/cLog.h"
+
+1583423232 source:c:\c++\programs\1dayrog\model\cworld\cworld.cpp
+	"CWorld.h"
+	"../../Sup/Logs/cLog.h"
+	<sstream>
+	"../../Sup/rndptk/rndptk.h"
+
+1584752881 c:\c++\programs\1dayrog\presenter\cpresenter.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"../model/CWorld/CWorld.h"
+	"../model/CRuler/CRuler.h"
+	"../model/CModel.h"
+	"../view/CView.h"
+
+1583258152 source:c:\c++\programs\1dayrog\model\cworld\cpersonlist.cpp
+	"CPersonList.h"
+	"../../Sup/Logs/cLog.h"
+
+1584828845 source:c:\c++\programs\1dayrog\presenter\cpresenter.cpp
+	"CPresenter.h"
+
+1579597446 source:c:\c++\programs\1dayrog\sup\rndptk\rndforclan.cpp
+	"rndforclan.h"
+
+1582194933 source:c:\c++\programs\1dayrog\sup\rndptk\rndname.cpp
+	"rndname.h"
+
+1582195188 source:c:\c++\programs\1dayrog\sup\rndptk\rndsname.cpp
+	"rndsname.h"
+
+1584829344 source:c:\c++\programs\1dayrog\model\cmodel.cpp
+	"CModel.h"
+
+1581719638 source:c:\c++\programs\1dayrog\model\cdiplomacy\cdiplomacy.cpp
+	"CDiplomacy.h"
+
+1581719596 c:\c++\programs\1dayrog\model\cdiplomacy\cdiplomacy.h
+	<stdio.h>
+	<iostream>
+	<vector>
+	<string>
+	<sstream>
+
+1583012584 source:c:\c++\programs\1dayrog\model\cworld\cevent.cpp
+	"CEvent.h"
+
+1583255692 c:\c++\programs\1dayrog\model\cworld\cevent.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"GWorld.h"
+	"CBackgrounds.h"
+	"CPerson.h"
+
+1582576766 source:c:\c++\programs\1dayrog\model\cworld\ceventchain.cpp
+	"CEventChain.h"
+
+1582576766 c:\c++\programs\1dayrog\model\cworld\ceventchain.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"GWorld.h"
+	"CEvent.h"
+	"CPerson.h"
+
+1583257240 c:\c++\programs\1dayrog\model\cworld\ceventlist.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"CEvent.h"
+	"CBackgroundsList.h"
+
+1583254709 c:\c++\programs\1dayrog\model\cworld\ceventrandomiser\ceventrandomiser.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"../CEventList.h"
+	"../GWorld.h"
+	"../CBackgroundsList.h"
+	"../CLocation.h"
+
+1583255692 source:c:\c++\programs\1dayrog\model\cworld\ceventlist.cpp
+	"CEventList.h"
+	"windows.h"
+
+1583255894 source:c:\c++\programs\1dayrog\model\cworld\ceventrandomiser\ceventrandomiser.cpp
+	"CEventRandomiser.h"
+
+1582297922 source:c:\c++\programs\1dayrog\sup\rndptk\ctruerandom.cpp
+	"CTrueRandom.h"
+	"windows.h"
+
+1582291808 c:\c++\programs\1dayrog\sup\rndptk\ctruerandom.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	<random>
+	<cstdlib>
+
+1583016349 c:\c++\programs\1dayrog\sup\soundplayer\csoundplayer.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"SDL.h"
+	<SDL_mixer.h>
+
+1583147457 source:c:\c++\programs\1dayrog\model\cdialogue\cdialogueblock.cpp
+	"CDialogueBlock.h"
+
+1583148015 c:\c++\programs\1dayrog\model\cdialogue\cdialogueblock.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+
+1583147457 source:c:\c++\programs\1dayrog\model\cdialogue\cdialogue.cpp
+	"CDialogue.h"
+
+1583148015 c:\c++\programs\1dayrog\model\cdialogue\cdialogue.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"CDialogueBlock.h"
+
+1583147457 source:c:\c++\programs\1dayrog\model\cdialogue\cdialoguelist.cpp
+	"CDialogueList.h"
+
+1583102090 c:\c++\programs\1dayrog\model\cdialogue\cdialoguelist.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"CDialogue.h"
+
+1583148039 source:c:\c++\programs\1dayrog\model\cdialogue\console_dialogue_presenter.cpp
+	"console_dialogue_presenter.h"
+	"CDialogueBlock.h"
+
+1583147457 c:\c++\programs\1dayrog\model\cdialogue\console_dialogue_presenter.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"CDialogue.h"
+
+1584752130 c:\c++\programs\1dayrog\model\creatures\cpawn.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"../CWorld/CPerson.h"
+
+1583348264 source:c:\c++\programs\1dayrog\model\cruler\cturnqueue.cpp
+	"CTurnQueue.h"
+
+1584709394 c:\c++\programs\1dayrog\model\cruler\cturnqueue.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"../CWorld/CPerson.h"
+	"../CLevel/CLevel.h"
+	"../CGlobalModel.h"
+
+1583345102 source:c:\c++\programs\1dayrog\view\menusys\cmenu.cpp
+	"CMenu.h"
+
+1584830005 c:\c++\programs\1dayrog\view\menusys\cmenu.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"../../model/CGlobalModel.h"
+
+1584800370 source:c:\c++\programs\1dayrog\view\cview.cpp
+	"CView.h"
+
+1584752512 c:\c++\programs\1dayrog\view\cview.h
+	<stdio.h>
+	<iostream>
+	<vector>
+	<string>
+	<sstream>
+	"SDL.h"
+	"../Sup/SDL_stuf/baseSDL.h"
+	"../model/CModel.h"
+
+1584829344 source:c:\c++\programs\1dayrog\model\cmenu\cmenulist.cpp
+	"CMenuList.h"
+
+1584829523 c:\c++\programs\1dayrog\model\cmenu\cmenulist.h
+	<stdio.h>
+	<iostream>
+	<vector>
+	<string>
+	<sstream>
+	"../../view/CView.h"
+	"../../view/MenuSys/CMenu.h"
+	"../../pcgGlobal.h"
+	"../CGlobalModel.h"
+
+1584752898 source:d:\72007\c++\programs\1dayrog\main.cpp
+	<cstdlib>
+	<iostream>
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"presenter/CPresenter.h"
+	"model/CWorld/GWorld.h"
+	"Sup/SoundPlayer/CSoundPlayer.h"
+	"model/CDialogue/CDialogueList.h"
+	"model/CDialogue/console_dialogue_presenter.h"
+	"view/CView.h"
+
+1584752881 d:\72007\c++\programs\1dayrog\presenter\cpresenter.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"../model/CWorld/CWorld.h"
+	"../model/CRuler/CRuler.h"
+	"../model/CModel.h"
+	"../view/CView.h"
+
+1584753454 d:\72007\c++\programs\1dayrog\model\cworld\cworld.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"CLocation.h"
+	"CPerson.h"
+	"CClan.h"
+	"CClanList.h"
+	"CPersonList.h"
+	"GWorld.h"
+	"CEventList.h"
+	"CEventRandomiser/CEventRandomiser.h"
+	"CEventChain.h"
+	"../../Sup/rndptk/CTrueRandom.h"
+
+1584226400 d:\72007\c++\programs\1dayrog\model\cworld\clocation.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"CPerson.h"
+	"../CLevel/CMap/CTile.h"
+	"GWorld.h"
+
+1583422834 d:\72007\c++\programs\1dayrog\model\cworld\cperson.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"GWorld.h"
+	"CBackgrounds.h"
+
+1583422866 d:\72007\c++\programs\1dayrog\model\cworld\gworld.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"../../pcgGlobal.h"
+
+1583277054 d:\72007\c++\programs\1dayrog\pcgglobal.h
+	<iostream>
+	<stdio.h>
+	<string>
+	<map>
+	<vector>
+	<sstream>
+	<string>
+	"SDL.h"
+	"Windows.h"
+
+1583257240 d:\72007\c++\programs\1dayrog\model\cworld\cbackgrounds.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"GWorld.h"
+
+1579595780 d:\72007\c++\programs\1dayrog\model\clevel\cmap\ctile.h
+	<stdio.h>
+	<iostream>
+	<vector>
+	<string>
+	<sstream>
+	"../../CGlobalModel.h"
+	"../../CBaseModelObject.h"
+
+1584832083 d:\72007\c++\programs\1dayrog\model\cglobalmodel.h
+	<stdio.h>
+	<iostream>
+	<vector>
+	<string>
+	<sstream>
+	"../pcgGlobal.h"
+	"CBaseModelObject.h"
+
+1579595126 d:\72007\c++\programs\1dayrog\model\cbasemodelobject.h
+	<stdio.h>
+	<iostream>
+	<vector>
+	<string>
+	<sstream>
+	"../pcgGlobal.h"
+
+1582282016 d:\72007\c++\programs\1dayrog\model\cworld\cclan.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"GWorld.h"
+	"CPerson.h"
+
+1579857332 d:\72007\c++\programs\1dayrog\model\cworld\cclanlist.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"../../Sup/rndptk/rndforclan.h"
+	"CClan.h"
+
+1579596162 d:\72007\c++\programs\1dayrog\sup\rndptk\rndforclan.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"rndptk.h"
+
+1578298430 d:\72007\c++\programs\1dayrog\sup\rndptk\rndptk.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+
+1583257945 d:\72007\c++\programs\1dayrog\model\cworld\cpersonlist.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"../../Sup/rndptk/rndname.h"
+	"../../Sup/rndptk/rndsname.h"
+	"../../Sup/rndptk/rndptk.h"
+	"CPerson.h"
+	"CBackgroundsList.h"
+
+1582194933 d:\72007\c++\programs\1dayrog\sup\rndptk\rndname.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+
+1582195188 d:\72007\c++\programs\1dayrog\sup\rndptk\rndsname.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+
+1582366522 d:\72007\c++\programs\1dayrog\model\cworld\cbackgroundslist.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"CBackgrounds.h"
+
+1583257240 d:\72007\c++\programs\1dayrog\model\cworld\ceventlist.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"CEvent.h"
+	"CBackgroundsList.h"
+
+1583255692 d:\72007\c++\programs\1dayrog\model\cworld\cevent.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"GWorld.h"
+	"CBackgrounds.h"
+	"CPerson.h"
+
+1583254709 d:\72007\c++\programs\1dayrog\model\cworld\ceventrandomiser\ceventrandomiser.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"../CEventList.h"
+	"../GWorld.h"
+	"../CBackgroundsList.h"
+	"../CLocation.h"
+
+1582576766 d:\72007\c++\programs\1dayrog\model\cworld\ceventchain.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"GWorld.h"
+	"CEvent.h"
+	"CPerson.h"
+
+1582291808 d:\72007\c++\programs\1dayrog\sup\rndptk\ctruerandom.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	<random>
+	<cstdlib>
+
+1584709733 d:\72007\c++\programs\1dayrog\model\cruler\cruler.h
+	<stdio.h>
+	<iostream>
+	<vector>
+	<string>
+	<sstream>
+	"../CPlayer/CPlayer.h"
+	"CTurnQueue.h"
+
+1584752146 d:\72007\c++\programs\1dayrog\model\cplayer\cplayer.h
+	<stdio.h>
+	<iostream>
+	<vector>
+	<string>
+	<sstream>
+	"../../Sup/QABsys/trueQAB.h"
+	"../CBaseModelObject.h"
+	"../Creatures/CBaseCreature.h"
+
+1578298428 d:\72007\c++\programs\1dayrog\sup\qabsys\trueqab.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	"../../pcgGlobal.h"
+	"SDL.h"
+	"SDL_ttf.h"
+	"../Logs/ScreenSaver/CScreenSaver.h"
+
+1578298428 d:\72007\c++\programs\1dayrog\sup\logs\screensaver\cscreensaver.h
+	<iostream>
+	<ostream>
+	<stdio.h>
+	<string>
+	<map>
+	<vector>
+	<fstream>
+	<sstream>
+	"../cLog.h"
+	"../../../pcgGlobal.h"
+
+1582149221 d:\72007\c++\programs\1dayrog\sup\logs\clog.h
+	<iostream>
+	<ostream>
+	<stdio.h>
+	<string>
+	<map>
+	<vector>
+	<fstream>
+
+1584709394 d:\72007\c++\programs\1dayrog\model\cruler\cturnqueue.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"../CWorld/CPerson.h"
+	"../CLevel/CLevel.h"
+	"../CGlobalModel.h"
+
+1584752701 d:\72007\c++\programs\1dayrog\model\clevel\clevel.h
+	<stdio.h>
+	<iostream>
+	<vector>
+	<string>
+	<sstream>
+	"../CGlobalModel.h"
+	"../CBaseModelObject.h"
+	"CMap/CMap.h"
+	"../CPlayer/CPlayer.h"
+	"../Creatures/CEnemy/CEnemy.h"
+	"../Creatures/CEnemy/CEnemy_list.h"
+	"../CWorld/GWorld.h"
+	"../CWorld/CWorld.h"
+	"../CWorld/CPerson.h"
+	"../CRuler/CRuler.h"
+	"../Creatures/CPawn.h"
+
+1579860766 d:\72007\c++\programs\1dayrog\model\clevel\cmap\cmap.h
+	<stdio.h>
+	<iostream>
+	<vector>
+	<string>
+	<sstream>
+	"../../CGlobalModel.h"
+	"../../CBaseModelObject.h"
+	"CTile.h"
+	"../../CWorld/CLocation.h"
+
+1584828846 d:\72007\c++\programs\1dayrog\model\cmodel.h
+	<stdio.h>
+	<iostream>
+	<vector>
+	<string>
+	<sstream>
+	"CGlobalModel.h"
+	"CBaseModelObject.h"
+	"CLevel/CLevel.h"
+	"CRuler/CRuler.h"
+	"CPlayer/CPlayer.h"
+
+1584752512 d:\72007\c++\programs\1dayrog\view\cview.h
+	<stdio.h>
+	<iostream>
+	<vector>
+	<string>
+	<sstream>
+	"SDL.h"
+	"../Sup/SDL_stuf/baseSDL.h"
+	"../model/CModel.h"
+
+1578482832 d:\72007\c++\programs\1dayrog\sup\sdl_stuf\basesdl.h
+	<iostream>
+	<stdio.h>
+	<string>
+	<string>
+	<sstream>
+	"SDL.h"
+	"SDL_ttf.h"
+	"cGraf.h"
+	"Surface_hand.h"
+	"../../pcgGlobal.h"
+	"GSDL.h"
+
+1578298430 d:\72007\c++\programs\1dayrog\sup\sdl_stuf\cgraf.h
+	<iostream>
+	<ctime>
+	<vector>
+	<stdio.h>
+	"SDL.h"
+	"customSDL.h"
+	<iostream>
+	<ctime>
+	<vector>
+	"SDL.h"
+	"../../pcgGlobal.h"
+
+1578298430 d:\72007\c++\programs\1dayrog\sup\sdl_stuf\customsdl.h
+	<iostream>
+	<stdio.h>
+	<string>
+	<cmath>
+	<string>
+	<sstream>
+	"SDL.h"
+	"SDL_ttf.h"
+	"cGraf.h"
+	"Surface_hand.h"
+	"../../pcgGlobal.h"
+	"GSDL.h"
+
+1578298430 d:\72007\c++\programs\1dayrog\sup\sdl_stuf\surface_hand.h
+	<iostream>
+	<stdio.h>
+	<string>
+	<cmath>
+	<string>
+	<sstream>
+	"SDL.h"
+	"SDL_ttf.h"
+	"../../pcgGlobal.h"
+
+1578298430 d:\72007\c++\programs\1dayrog\sup\sdl_stuf\gsdl.h
+
+1583016349 d:\72007\c++\programs\1dayrog\sup\soundplayer\csoundplayer.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"SDL.h"
+	<SDL_mixer.h>
+
+1583102090 d:\72007\c++\programs\1dayrog\model\cdialogue\cdialoguelist.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"CDialogue.h"
+
+1583148015 d:\72007\c++\programs\1dayrog\model\cdialogue\cdialogue.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"CDialogueBlock.h"
+
+1583148015 d:\72007\c++\programs\1dayrog\model\cdialogue\cdialogueblock.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+
+1583147457 d:\72007\c++\programs\1dayrog\model\cdialogue\console_dialogue_presenter.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"CDialogue.h"
+
+1583147457 source:d:\72007\c++\programs\1dayrog\model\cdialogue\cdialogue.cpp
+	"CDialogue.h"
+
+1583147457 source:d:\72007\c++\programs\1dayrog\model\cdialogue\cdialogueblock.cpp
+	"CDialogueBlock.h"
+
+1583147457 source:d:\72007\c++\programs\1dayrog\model\cdialogue\cdialoguelist.cpp
+	"CDialogueList.h"
+
+1583148039 source:d:\72007\c++\programs\1dayrog\model\cdialogue\console_dialogue_presenter.cpp
+	"console_dialogue_presenter.h"
+	"CDialogueBlock.h"
+
+1581719638 source:d:\72007\c++\programs\1dayrog\model\cdiplomacy\cdiplomacy.cpp
+	"CDiplomacy.h"
+
+1581719596 d:\72007\c++\programs\1dayrog\model\cdiplomacy\cdiplomacy.h
+	<stdio.h>
+	<iostream>
+	<vector>
+	<string>
+	<sstream>
+
+1579595746 source:d:\72007\c++\programs\1dayrog\model\citem\cinventory.cpp
+	"CInventory.h"
+
+1579595746 d:\72007\c++\programs\1dayrog\model\citem\cinventory.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"../CBaseModelObject.h"
+	"CBaseItem.h"
+
+1579595004 d:\72007\c++\programs\1dayrog\model\citem\cbaseitem.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"../CGlobalModel.h"
+
+1584752130 source:d:\72007\c++\programs\1dayrog\model\clevel\clevel.cpp
+	"CLevel.h"
+
+1579860890 source:d:\72007\c++\programs\1dayrog\model\clevel\cmap\cmap.cpp
+	"CMap.h"
+
+1578781846 source:d:\72007\c++\programs\1dayrog\model\clevel\cmap\ctile.cpp
+	"CTile.h"
+
+1584829344 source:d:\72007\c++\programs\1dayrog\model\cmodel.cpp
+	"CModel.h"
+
+1584752189 source:d:\72007\c++\programs\1dayrog\model\cruler\cruler.cpp
+	"CRuler.h"
+	"../CLevel/CLevel.h"
+
+1583348264 source:d:\72007\c++\programs\1dayrog\model\cruler\cturnqueue.cpp
+	"CTurnQueue.h"
+
+1582366468 source:d:\72007\c++\programs\1dayrog\model\cworld\cbackgrounds.cpp
+	"CBackgrounds.h"
+
+1582366468 source:d:\72007\c++\programs\1dayrog\model\cworld\cbackgroundslist.cpp
+	"CBackgroundsList.h"
+
+1582298396 source:d:\72007\c++\programs\1dayrog\model\cworld\cclan.cpp
+	"CClan.h"
+
+1579857332 source:d:\72007\c++\programs\1dayrog\model\cworld\cclanlist.cpp
+	"CClanList.h"
+
+1583012584 source:d:\72007\c++\programs\1dayrog\model\cworld\cevent.cpp
+	"CEvent.h"
+
+1582576766 source:d:\72007\c++\programs\1dayrog\model\cworld\ceventchain.cpp
+	"CEventChain.h"
+
+1583255692 source:d:\72007\c++\programs\1dayrog\model\cworld\ceventlist.cpp
+	"CEventList.h"
+	"windows.h"
+
+1583255894 source:d:\72007\c++\programs\1dayrog\model\cworld\ceventrandomiser\ceventrandomiser.cpp
+	"CEventRandomiser.h"
+
+1584226400 source:d:\72007\c++\programs\1dayrog\model\cworld\clocation.cpp
+	"CLocation.h"
+	"../../Sup/Logs/cLog.h"
+
+1583258152 source:d:\72007\c++\programs\1dayrog\model\cworld\cpersonlist.cpp
+	"CPersonList.h"
+	"../../Sup/Logs/cLog.h"
+
+1583423232 source:d:\72007\c++\programs\1dayrog\model\cworld\cworld.cpp
+	"CWorld.h"
+	"../../Sup/Logs/cLog.h"
+	<sstream>
+	"../../Sup/rndptk/rndptk.h"
+
+1584828845 source:d:\72007\c++\programs\1dayrog\presenter\cpresenter.cpp
+	"CPresenter.h"
+
+1578298428 source:d:\72007\c++\programs\1dayrog\sup\eternalsdl\ceternalsdl.cpp
+
+1578330254 source:d:\72007\c++\programs\1dayrog\sup\loadwindow\cloadwindow.cpp
+	"CLoadWindow.h"
+
+1578329618 d:\72007\c++\programs\1dayrog\sup\loadwindow\cloadwindow.h
+	<iostream>
+	<stdio.h>
+	<string>
+	<string>
+	<sstream>
+	"SDL.h"
+	"SDL_ttf.h"
+	"../../pcgGlobal.h"
+	"../SDL_stuf/CRenderGate.h"
+	"../SDL_stuf/baseSDL.h"
+
+1578298648 d:\72007\c++\programs\1dayrog\sup\sdl_stuf\crendergate.h
+	<iostream>
+	<stdio.h>
+	<string>
+	<cmath>
+	<string>
+	<sstream>
+	<vector>
+	"SDL.h"
+	"SDL_ttf.h"
+
+1582149411 source:d:\72007\c++\programs\1dayrog\sup\logs\clog.cpp
+	"cLog.h"
+
+1578298428 source:d:\72007\c++\programs\1dayrog\sup\logs\screensaver\cscreensaver.cpp
+	"CScreenSaver.h"
+
+1578298428 source:d:\72007\c++\programs\1dayrog\sup\menu_sys\button.cpp
+	"Button.h"
+
+1578298428 d:\72007\c++\programs\1dayrog\sup\menu_sys\button.h
+	<iostream>
+	<vector>
+	<stdio.h>
+	<string>
+	"../QABsys/trueQAB.h"
+
+1578298428 source:d:\72007\c++\programs\1dayrog\sup\menu_sys\menu.cpp
+	"Menu.h"
+
+1578298428 d:\72007\c++\programs\1dayrog\sup\menu_sys\menu.h
+	<iostream>
+	<vector>
+	<stdio.h>
+	<string>
+	<sstream>
+	"../QABsys/trueQAB.h"
+	"Button.h"
+
+1583014362 source:d:\72007\c++\programs\1dayrog\sup\menu_sys\menu_hand.cpp
+	"Menu_hand.h"
+
+1578298428 d:\72007\c++\programs\1dayrog\sup\menu_sys\menu_hand.h
+	<iostream>
+	<vector>
+	<stdio.h>
+	<string>
+	"../QABsys/trueQAB.h"
+	"Menu.h"
+
+1582297922 source:d:\72007\c++\programs\1dayrog\sup\rndptk\ctruerandom.cpp
+	"CTrueRandom.h"
+	"windows.h"
+
+1579597446 source:d:\72007\c++\programs\1dayrog\sup\rndptk\rndforclan.cpp
+	"rndforclan.h"
+
+1582194933 source:d:\72007\c++\programs\1dayrog\sup\rndptk\rndname.cpp
+	"rndname.h"
+
+1582287164 source:d:\72007\c++\programs\1dayrog\sup\rndptk\rndptk.cpp
+	"rndptk.h"
+
+1582195188 source:d:\72007\c++\programs\1dayrog\sup\rndptk\rndsname.cpp
+	"rndsname.h"
+
+1578569770 source:d:\72007\c++\programs\1dayrog\sup\russianfont\crussianfont.cpp
+	"CRussianFont.h"
+
+1578569800 d:\72007\c++\programs\1dayrog\sup\russianfont\crussianfont.h
+	<iostream>
+	<stdio.h>
+	<string>
+	<string>
+	<sstream>
+	"SDL.h"
+	"SDL_ttf.h"
+	"../../pcgGlobal.h"
+
+1578298430 source:d:\72007\c++\programs\1dayrog\sup\sdl_stuf\anima.cpp
+
+1578570286 source:d:\72007\c++\programs\1dayrog\sup\sdl_stuf\basesdl.cpp
+	"baseSDL.h"
+
+1578298430 source:d:\72007\c++\programs\1dayrog\sup\sdl_stuf\crendergate.cpp
+	"CRenderGate.h"
+
+1578299738 source:d:\72007\c++\programs\1dayrog\sup\sdl_stuf\customsdl.cpp
+	"customSDL.h"
+
+1578299832 source:d:\72007\c++\programs\1dayrog\sup\sdl_stuf\cview.cpp
+	"cGraf.h"
+
+1578298430 source:d:\72007\c++\programs\1dayrog\sup\sdl_stuf\graf_pp.cpp
+	"Graf_PP.h"
+
+1578298430 d:\72007\c++\programs\1dayrog\sup\sdl_stuf\graf_pp.h
+	<iostream>
+	<stdio.h>
+	<vector>
+	<thread>
+	<sstream>
+	<string>
+	"SDL.h"
+	"cGraf.h"
+	"customSDL.h"
+	"../Logs/cLog.h"
+
+1578650956 source:d:\72007\c++\programs\1dayrog\sup\sdl_stuf\otf_render.cpp
+	"OTF_render.h"
+
+1578655978 d:\72007\c++\programs\1dayrog\sup\sdl_stuf\otf_render.h
+	<iostream>
+	<stdio.h>
+	<string>
+	<string>
+	<sstream>
+	"SDL.h"
+	"SDL_ttf.h"
+	"cGraf.h"
+	"baseSDL.h"
+	"Surface_hand.h"
+	"../../pcgGlobal.h"
+	"GSDL.h"
+	"../QABsys/trueQAB.h"
+	"../RussianFont/CRussianFont.h"
+
+1578298430 source:d:\72007\c++\programs\1dayrog\sup\sdl_stuf\ttf_render.cpp
+	"TTF_render.h"
+
+1578298430 d:\72007\c++\programs\1dayrog\sup\sdl_stuf\ttf_render.h
+	<iostream>
+	<stdio.h>
+	<string>
+	<cmath>
+	<string>
+	<sstream>
+	"SDL.h"
+	"SDL_ttf.h"
+	"cGraf.h"
+	"../../pcgGlobal.h"
+	"../../Sup/QABsys/trueQAB.h"
+
+1578298430 source:d:\72007\c++\programs\1dayrog\sup\sdl_stuf\viewport.cpp
+	"Viewport.h"
+
+1578298430 d:\72007\c++\programs\1dayrog\sup\sdl_stuf\viewport.h
+	<iostream>
+	<ctime>
+	<vector>
+	"SDL.h"
+	"../../pcgGlobal.h"
+
+1578298430 source:d:\72007\c++\programs\1dayrog\sup\table\cstolb.cpp
+	"CStolb.h"
+
+1578298430 d:\72007\c++\programs\1dayrog\sup\table\cstolb.h
+	<iostream>
+	<stdio.h>
+	<string>
+	<cmath>
+	<string>
+	<sstream>
+	"SDL.h"
+	"SDL_ttf.h"
+	"../SDL_stuf/cGraf.h"
+	"../SDL_stuf/Surface_hand.h"
+	"../../pcgGlobal.h"
+	"../QABsys/trueQAB.h"
+
+1578298430 source:d:\72007\c++\programs\1dayrog\sup\table\ctable.cpp
+	"CTable.h"
+
+1578298430 d:\72007\c++\programs\1dayrog\sup\table\ctable.h
+	<iostream>
+	<stdio.h>
+	<string>
+	<cmath>
+	<string>
+	<sstream>
+	"SDL.h"
+	"SDL_ttf.h"
+	"../SDL_stuf/cGraf.h"
+	"../SDL_stuf/Surface_hand.h"
+	"../../pcgGlobal.h"
+	"../QABsys/trueQAB.h"
+	"CStolb.h"
+
+1578298430 source:d:\72007\c++\programs\1dayrog\sup\table\ctabledrawer.cpp
+	"CTableDrawer.h"
+
+1578298430 d:\72007\c++\programs\1dayrog\sup\table\ctabledrawer.h
+	<iostream>
+	<stdio.h>
+	<string>
+	<cmath>
+	<string>
+	<sstream>
+	"SDL.h"
+	"SDL_ttf.h"
+	"../SDL_stuf/customSDL.h"
+	"../SDL_stuf/cGraf.h"
+	"../SDL_stuf/Surface_hand.h"
+	"../SDL_stuf/Viewport.h"
+	"CTable.h"
+
+1584800370 source:d:\72007\c++\programs\1dayrog\view\cview.cpp
+	"CView.h"
+
+1584830555 source:d:\72007\c++\programs\1dayrog\view\menusys\cmenu.cpp
+	"CMenu.h"
+
+1584830555 d:\72007\c++\programs\1dayrog\view\menusys\cmenu.h
+	<iostream>
+	<vector>
+	<string>
+	<stdio.h>
+	<ctime>
+	"../../model/CGlobalModel.h"
+

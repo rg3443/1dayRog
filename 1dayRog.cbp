@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="1dayRog" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/1dayRog" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/1dayRog" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+		</Compiler>
+		<Unit filename="Sup/EternalSDL/CEternalSDL.cpp" />
+		<Unit filename="Sup/EternalSDL/CEternalSDL.h" />
+		<Unit filename="Sup/LoadWindow/CLoadWindow.cpp" />
+		<Unit filename="Sup/LoadWindow/CLoadWindow.h" />
+		<Unit filename="Sup/Logs/ScreenSaver/CScreenSaver.cpp" />
+		<Unit filename="Sup/Logs/ScreenSaver/CScreenSaver.h" />
+		<Unit filename="Sup/Logs/cLog.cpp" />
+		<Unit filename="Sup/Logs/cLog.h" />
+		<Unit filename="Sup/Menu_sys/Button.cpp" />
+		<Unit filename="Sup/Menu_sys/Button.h" />
+		<Unit filename="Sup/Menu_sys/Menu.cpp" />
+		<Unit filename="Sup/Menu_sys/Menu.h" />
+		<Unit filename="Sup/Menu_sys/Menu_hand.cpp" />
+		<Unit filename="Sup/Menu_sys/Menu_hand.h" />
+		<Unit filename="Sup/QABsys/trueQAB.cpp" />
+		<Unit filename="Sup/QABsys/trueQAB.h" />
+		<Unit filename="Sup/RussianFont/CRussianFont.cpp" />
+		<Unit filename="Sup/RussianFont/CRussianFont.h" />
+		<Unit filename="Sup/SDL_stuf/Anima.cpp" />
+		<Unit filename="Sup/SDL_stuf/Anima.h" />
+		<Unit filename="Sup/SDL_stuf/CRenderGate.cpp" />
+		<Unit filename="Sup/SDL_stuf/CRenderGate.h" />
+		<Unit filename="Sup/SDL_stuf/GSDL.h" />
+		<Unit filename="Sup/SDL_stuf/Graf_PP.cpp" />
+		<Unit filename="Sup/SDL_stuf/Graf_PP.h" />
+		<Unit filename="Sup/SDL_stuf/OTF_render.cpp" />
+		<Unit filename="Sup/SDL_stuf/OTF_render.h" />
+		<Unit filename="Sup/SDL_stuf/Surface_hand.h" />
+		<Unit filename="Sup/SDL_stuf/TTF_render.cpp" />
+		<Unit filename="Sup/SDL_stuf/TTF_render.h" />
+		<Unit filename="Sup/SDL_stuf/Viewport.cpp" />
+		<Unit filename="Sup/SDL_stuf/Viewport.h" />
+		<Unit filename="Sup/SDL_stuf/baseSDL.cpp" />
+		<Unit filename="Sup/SDL_stuf/baseSDL.h" />
+		<Unit filename="Sup/SDL_stuf/cGraf.h" />
+		<Unit filename="Sup/SDL_stuf/cView.cpp" />
+		<Unit filename="Sup/SDL_stuf/customSDL.cpp" />
+		<Unit filename="Sup/SDL_stuf/customSDL.h" />
+		<Unit filename="Sup/SoundPlayer/CSoundPlayer.h" />
+		<Unit filename="Sup/Table/CStolb.cpp" />
+		<Unit filename="Sup/Table/CStolb.h" />
+		<Unit filename="Sup/Table/CTable.cpp" />
+		<Unit filename="Sup/Table/CTable.h" />
+		<Unit filename="Sup/Table/CTableDrawer.cpp" />
+		<Unit filename="Sup/Table/CTableDrawer.h" />
+		<Unit filename="Sup/rndptk/CTrueRandom.cpp" />
+		<Unit filename="Sup/rndptk/CTrueRandom.h" />
+		<Unit filename="Sup/rndptk/rndforclan.cpp" />
+		<Unit filename="Sup/rndptk/rndforclan.h" />
+		<Unit filename="Sup/rndptk/rndname.cpp" />
+		<Unit filename="Sup/rndptk/rndname.h" />
+		<Unit filename="Sup/rndptk/rndptk.cpp" />
+		<Unit filename="Sup/rndptk/rndptk.h" />
+		<Unit filename="Sup/rndptk/rndsname.cpp" />
+		<Unit filename="Sup/rndptk/rndsname.h" />
+		<Unit filename="main.cpp" />
+		<Unit filename="model/CBaseModelObject.h" />
+		<Unit filename="model/CDialogue/CDialogue.cpp" />
+		<Unit filename="model/CDialogue/CDialogue.h" />
+		<Unit filename="model/CDialogue/CDialogueBlock.cpp" />
+		<Unit filename="model/CDialogue/CDialogueBlock.h" />
+		<Unit filename="model/CDialogue/CDialogueList.cpp" />
+		<Unit filename="model/CDialogue/CDialogueList.h" />
+		<Unit filename="model/CDialogue/console_dialogue_presenter.cpp" />
+		<Unit filename="model/CDialogue/console_dialogue_presenter.h" />
+		<Unit filename="model/CDiplomacy/CDiplomacy.cpp" />
+		<Unit filename="model/CDiplomacy/CDiplomacy.h" />
+		<Unit filename="model/CGlobalModel.h" />
+		<Unit filename="model/CItem/CBaseItem.h" />
+		<Unit filename="model/CItem/CFoodItem.h" />
+		<Unit filename="model/CItem/CInstrument.h" />
+		<Unit filename="model/CItem/CInventory.cpp" />
+		<Unit filename="model/CItem/CInventory.h" />
+		<Unit filename="model/CItem/CWeaponItem.h" />
+		<Unit filename="model/CLevel/CLevel.cpp" />
+		<Unit filename="model/CLevel/CLevel.h" />
+		<Unit filename="model/CLevel/CMap/CMap.cpp" />
+		<Unit filename="model/CLevel/CMap/CMap.h" />
+		<Unit filename="model/CLevel/CMap/CTile.cpp" />
+		<Unit filename="model/CLevel/CMap/CTile.h" />
+		<Unit filename="model/CMenu/CMenuList.cpp" />
+		<Unit filename="model/CMenu/CMenuList.h" />
+		<Unit filename="model/CModel.cpp" />
+		<Unit filename="model/CModel.h" />
+		<Unit filename="model/CPlayer/CPlayer.h" />
+		<Unit filename="model/CRuler/CRuler.cpp" />
+		<Unit filename="model/CRuler/CRuler.h" />
+		<Unit filename="model/CRuler/CTurnQueue.cpp" />
+		<Unit filename="model/CRuler/CTurnQueue.h" />
+		<Unit filename="model/CWorld/CBackgrounds.cpp" />
+		<Unit filename="model/CWorld/CBackgrounds.h" />
+		<Unit filename="model/CWorld/CBackgroundsList.cpp" />
+		<Unit filename="model/CWorld/CBackgroundsList.h" />
+		<Unit filename="model/CWorld/CClan.cpp" />
+		<Unit filename="model/CWorld/CClan.h" />
+		<Unit filename="model/CWorld/CClanList.cpp" />
+		<Unit filename="model/CWorld/CClanList.h" />
+		<Unit filename="model/CWorld/CEvent.cpp" />
+		<Unit filename="model/CWorld/CEvent.h" />
+		<Unit filename="model/CWorld/CEventChain.cpp" />
+		<Unit filename="model/CWorld/CEventChain.h" />
+		<Unit filename="model/CWorld/CEventList.cpp" />
+		<Unit filename="model/CWorld/CEventList.h" />
+		<Unit filename="model/CWorld/CEventRandomiser/CEventRandomiser.cpp" />
+		<Unit filename="model/CWorld/CEventRandomiser/CEventRandomiser.h" />
+		<Unit filename="model/CWorld/CLocation.cpp" />
+		<Unit filename="model/CWorld/CLocation.h" />
+		<Unit filename="model/CWorld/CPerson.h" />
+		<Unit filename="model/CWorld/CPersonList.cpp" />
+		<Unit filename="model/CWorld/CPersonList.h" />
+		<Unit filename="model/CWorld/CSociete.h" />
+		<Unit filename="model/CWorld/CWorld.cpp" />
+		<Unit filename="model/CWorld/CWorld.h" />
+		<Unit filename="model/CWorld/GWorld.h" />
+		<Unit filename="model/Creatures/CBaseCreature.h" />
+		<Unit filename="model/Creatures/CCreatureTypeList.h" />
+		<Unit filename="model/Creatures/CEnemy/CEnemy.cpp" />
+		<Unit filename="model/Creatures/CEnemy/CEnemy.h" />
+		<Unit filename="model/Creatures/CEnemy/CEnemy_list.cpp" />
+		<Unit filename="model/Creatures/CEnemy/CEnemy_list.h" />
+		<Unit filename="model/Creatures/CPawn.h" />
+		<Unit filename="pcgGlobal.h" />
+		<Unit filename="presenter/CPresenter.cpp" />
+		<Unit filename="presenter/CPresenter.h" />
+		<Unit filename="view/CView.cpp" />
+		<Unit filename="view/CView.h" />
+		<Unit filename="view/MenuSys/CMenu.cpp" />
+		<Unit filename="view/MenuSys/CMenu.h" />
+		<Extensions>
+			<code_completion />
+			<envvars />
+			<debugger />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>
